@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Items</title>
+<style>
+  body { font-family: Arial, sans-serif; }
+  .folder { margin-bottom: 30px; }
+  .folder h2 { text-transform: capitalize; }
+  .images { display: flex; flex-wrap: wrap; gap: 10px; }
+  .images img { width: 120px; cursor: pointer; border: 1px solid #ccc; padding: 5px; }
+</style>
+</head>
+<body>
+
+<div class="folder">
+  <h2>Blue-sword</h2>
+  <div class="images">
+    <img src="Blue-sword/issumer-blue-sword.png" onclick="copyLink('Blue-sword','issumer-blue-sword.png')">
+  </div>
+</div>
+
+<div class="folder">
+  <h2>Red-sword</h2>
+  <div class="images">
+    <img src="Red-sword/example.png" onclick="copyLink('Red-sword','example.png')">
+  </div>
+</div>
+
+<div class="folder">
+  <h2>Green-sword</h2>
+  <div class="images">
+    <img src="Green-sword/example.png" onclick="copyLink('Green-sword','example.png')">
+  </div>
+</div>
+
+<div class="folder">
+  <h2>Light-blue-sword</h2>
+  <div class="images">
+    <img src="Light-blue-sword/example.png" onclick="copyLink('Light-blue-sword','example.png')">
+  </div>
+</div>
+
+<div class="folder">
+  <h2>White-sword</h2>
+  <div class="images">
+    <img src="White-sword/example.png" onclick="copyLink('White-sword','example.png')">
+  </div>
+</div>
+
+<div class="folder">
+  <h2>Black-sword</h2>
+  <div class="images">
+    <img src="Black-sword/example.png" onclick="copyLink('Black-sword','example.png')">
+  </div>
+</div>
+
+<div class="folder">
+  <h2>Purple-sword</h2>
+  <div class="images">
+    <img src="Purple-sword/example.png" onclick="copyLink('Purple-sword','example.png')">
+  </div>
+</div>
+
+<script>
+function copyLink(folder, filename) {
+    const link = `https://raw.githubusercontent.com/RL-Pbot/blue-sword/main/${folder}/${filename}`;
+    navigator.clipboard.writeText(link);
+}
+</script>
+
+</body>
+</html>
